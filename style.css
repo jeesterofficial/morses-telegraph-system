@@ -19,7 +19,6 @@
     --primary: #d9ffda;
     --button_text: #002b01;
     --secondary: #eeeeee;
-    --font: Arial, sans-serif;
 }
 
 /* =========================
@@ -31,6 +30,7 @@ body {
     color: var(--text);
     font-family: var(--font);
     line-height: 1.6;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 /* =========================
