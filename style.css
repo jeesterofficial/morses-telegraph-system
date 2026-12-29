@@ -63,7 +63,7 @@ button {
     padding: 10px 18px;
     border: none;
     border-radius: 6px;
-    background-color: var(--primary);
+    background-color: var(--button_text);
     color: white;
     font-size: 16px;
     cursor: pointer;
