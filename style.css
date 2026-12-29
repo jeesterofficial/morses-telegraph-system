@@ -14,9 +14,10 @@
 ========================= */
 
 :root {
-    --background: #ffffff;
-    --text: #222222;
-    --primary: #3478f6;
+    --background: #002b01;
+    --text: ##d9ffda;
+    --primary: #d9ffda;
+    --button_text = #002b01
     --secondary: #eeeeee;
     --font: Arial, sans-serif;
 }
